@@ -1,0 +1,8 @@
+Paracetamol 500mg, Lomus, 1200, 5, 45, 10
+Cetirizine 10mg, Quest, 800, 4, 35, 12
+Amoxicillin 500mg, Nepal Remedies, 500, 12, 110, 15
+Pantoprazole 40mg, Deurali-Janta, 600, 7, 60, 8
+ORS Sachet, Time Pharma, 300, 20, 180, 12
+Metformin 500mg, Aristo, 450, 6, 55, 10
+Azithromycin 500mg, Swostik, 200, 25, 220, 10
+Ibuprofen 400mg, Medreich, 700, 4, 38, 12
